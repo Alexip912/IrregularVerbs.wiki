@@ -33,10 +33,8 @@
 •	[Случай удачного ввода]
 
 	bought
-
 	bought
-
- [программа выдаёт:] All required forms entered correctly.
+   [программа выдаёт:] All required forms entered correctly.
 
 
                                                                                                                                                     
