@@ -5,25 +5,16 @@
 Пользователю выдается случайным образом глагол в форме **Infinitive(V1)** на английском языке, к которому необходимо написать 2 формы неправильного глагола на английском языке в единственном числе: **Past Simple (V2), Past Participle (V3).** После чего приложение проверяет правильность введённых пользователем слов, делает проверку: корректно ли введены данные глаголы. Далее выбирает следующий из списка глагол случайным образом, и пользователю остаётся повторить свои действия. Если форма(ы) была(и) некорректно введена(ы), то указывает на форму(ы), в которой(ых) была допущена ошибка. _Пример:_
 
 •	Your verb: < **Infinitive** (выбирается программой случайным образом из verbs.txt, например: do)>
-
 	Past Simple: did 
-
 	Past Participle: done
-
 	All required forms entered correctly.
-
 	Move on to the next.
                                                                                                                                                                      
-
 	
 •	Your verb: < **Infinitive** (например: sleep)>
-
 	Past Simple: slepted
-
 	Past Participle: slept
-
 	You made the mistake in form Past Simple. Right version: slept. 
-
 	Move on to the next.
 
 ### Формат входных данных
@@ -34,7 +25,7 @@
 
 	bought
 	bought
-   [программа выдаёт:] All required forms entered correctly.
+        [программа выдаёт:] All required forms entered correctly.
 
 
                                                                                                                                                     
@@ -42,13 +33,9 @@
 •	[Случай некорректного ввода. Пробел также считается посторонним символом]
 
 	ищгпре
-
 	boug ht
-
 	[программа выдаёт:] You made the mistake in form Past Simple. Right version: bought.
- 
 	You made the mistake in form Past Participle. Right version: bought.
- 
 	Move on to the next.
 
 ### Интерфейс приложения
