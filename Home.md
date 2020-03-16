@@ -11,31 +11,53 @@ IrregularVerbs. Приложение для проверки знания неп
 •	Past Participle: done
 
 •	All required forms entered correctly.
+
 •	 Move on to the next.
-•	
+
+	
 •	Your verb:: < Infinitive (например: sleep)>
+
 •	Past Simple: slepted
+
 •	Past Participle: slept
+
 •	You made the mistake in form Past Simple. Right version: slept. 
+
 •	Move on to the next.
-Формат входных данных
+
+**Формат входных данных**
+
 Ввод с клавиатуры на английской раскладке из стандартного потока stdio. Тип данных: char или string. Образец формата входных данных: пользователь должен вводить глаголы ТОЛЬКО из строчных букв английского алфавита. Если вести другие символы, то программа выводит правильный вариант глагола.  Пример:
+
 •	[Случай удачного ввода]
+
 •	bought
+
 •	bought
-•	
+
+	
 •	[Случай некорректного ввода. Пробел также считается посторонним символом]
+
 •	ищгпре
+
 •	boug ht
-•	[программа выдаёт:] You made the mistake in form Past Simple. Right version: bought. 
-•	You made the mistake in form Past Participle. Right version: bought. 
+
+•	[программа выдаёт:] You made the mistake in form Past Simple. Right version: bought.
+ 
+•	You made the mistake in form Past Participle. Right version: bought.
+ 
 •	Move on to the next.
-Интерфейс приложения
+
+**Интерфейс приложения**
 Данное приложение будет реализовано в консольном виде, без графического интерфейса.
 Исходные данные извне программы
 verbs.txt Данный текстовый файл содержит глаголы неправильной формы единственного числа(на английском). В каждой строке предусмотрен их порядок, и разделение через пробел. Первым в строке идёт глагол на английском языке формы Infinitive, выбираемый программой случайным образом для пользователя, к которому надо написать 2 формы неправильного глагола на английском. Вторым, после на английском языке формы Infinitive и пробела, идёт следующим глагол уже на английском языке формы Past Simple, который так же в конце имеет границу в виде запятой. Третьим по очереди идёт глагол на английском языке формы Past Participle. Общий вид в verbs.txt:
+
 •	be was been
+
 •	buy bought bought
+
 •	ring rang rung
+
 •	[и так далее..]
 
