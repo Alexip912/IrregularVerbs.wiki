@@ -10,9 +10,9 @@
 
 	Past Participle: done
 
-•	All required forms entered correctly.
+	All required forms entered correctly.
 
-•	 Move on to the next.
+	 Move on to the next.
                                                                                                                                                                      
 
 	
@@ -22,9 +22,9 @@
 
 	Past Participle: slept
 
-•	You made the mistake in form Past Simple. Right version: slept. 
+	You made the mistake in form Past Simple. Right version: slept. 
 
-•	Move on to the next.
+	Move on to the next.
 
 ### Формат входных данных
 
@@ -36,6 +36,8 @@
 
 	bought
 
+        [программа выдаёт:] All required forms entered correctly.
+
 
                                                                                                                                                     
 	
@@ -45,11 +47,11 @@
 
 	boug ht
 
-•	[программа выдаёт:] You made the mistake in form Past Simple. Right version: bought.
+	[программа выдаёт:] You made the mistake in form Past Simple. Right version: bought.
  
-•	You made the mistake in form Past Participle. Right version: bought.
+	You made the mistake in form Past Participle. Right version: bought.
  
-•	Move on to the next.
+	Move on to the next.
 
 ### Интерфейс приложения
 
