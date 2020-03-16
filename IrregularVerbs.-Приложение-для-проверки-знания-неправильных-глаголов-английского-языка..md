@@ -12,7 +12,7 @@
 
 	All required forms entered correctly.
 
-	 Move on to the next.
+	Move on to the next.
                                                                                                                                                                      
 
 	
@@ -36,7 +36,7 @@
 
 	bought
 
-        [программа выдаёт:] All required forms entered correctly.
+ [программа выдаёт:] All required forms entered correctly.
 
 
                                                                                                                                                     
