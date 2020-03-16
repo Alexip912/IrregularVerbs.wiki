@@ -6,23 +6,21 @@
 
 •	Your verb: < Infinitive (выбирается программой случайным образом из verbs.txt, например: do)>
 
-•	Past Simple: did 
+	Past Simple: did 
 
-•	Past Participle: done
+	Past Participle: done
 
 •	All required forms entered correctly.
 
 •	 Move on to the next.
-
-
-
+                                                                                                                                                                     
 
 	
-•	Your verb:: < Infinitive (например: sleep)>
+•	Your verb: < Infinitive (например: sleep)>
 
-•	Past Simple: slepted
+	Past Simple: slepted
 
-•	Past Participle: slept
+	Past Participle: slept
 
 •	You made the mistake in form Past Simple. Right version: slept. 
 
@@ -34,18 +32,18 @@
 
 •	[Случай удачного ввода]
 
-•	bought
+	bought
 
-•	bought
+	bought
 
 
-
+                                                                                                                                                    
 	
 •	[Случай некорректного ввода. Пробел также считается посторонним символом]
 
-•	ищгпре
+	ищгпре
 
-•	boug ht
+	boug ht
 
 •	[программа выдаёт:] You made the mistake in form Past Simple. Right version: bought.
  
